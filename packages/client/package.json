@@ -32,7 +32,7 @@
   "devDependencies": {
     "@botpress/api": "0.34.2",
     "@types/qs": "^6.9.7",
-    "esbuild": "^0.16.12",
+    "esbuild": "^0.25.0",
     "lodash": "^4.17.21",
     "puppeteer": "^22.0.0",
     "ts-node": "^10.9.2",
