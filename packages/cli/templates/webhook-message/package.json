@@ -8,7 +8,7 @@
   "dependencies": {
     "@botpress/client": "0.24.2",
     "@botpress/sdk": "0.8.38",
-    "axios": "^1.6.8"
+    "axios": "^0.30.3"
   },
   "devDependencies": {
     "@types/node": "^18.11.17",
